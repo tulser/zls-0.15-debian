@@ -1,0 +1,9 @@
+Version: 5
+
+Template: GitHub
+Owner: zigtools
+Project: zls
+Matching-Pattern: https://api.github.com/repos/[^/]+/[^/]+/git/refs/tags/(0.15.[0-9])
+## FIXME: Tarballs are signed with minisign, which is presently unsupported
+## `upstream/signing-key` has the minisign key to verify the upstream tarballs
+#Pgp-Sig-Url-Mangle: s/$/.minisig/
